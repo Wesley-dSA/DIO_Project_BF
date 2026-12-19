@@ -1,0 +1,6 @@
+teste
+professor
+aluno
+admin
+msfadmin
+user

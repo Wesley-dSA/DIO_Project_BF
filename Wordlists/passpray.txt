@@ -1,0 +1,4 @@
+123456
+Welcome123
+password
+msfadmin

@@ -1,0 +1,74 @@
+Medusa v2.3 [http://www.foofus.net] (C) JoMo-Kun / Foofus Networks <jmk@foofus.net>
+
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: teste (1 of 6, 5 complete) Password: senha123 (1 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: teste Password: senha123 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: professor (2 of 6, 7 complete) Password: msfadmin (1 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: professor Password: msfadmin [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: teste (1 of 6, 8 complete) Password: password (2 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: teste Password: password [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: professor (2 of 6, 9 complete) Password: senha123 (2 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: professor Password: senha123 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: professor (2 of 6, 10 complete) Password: password (3 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: professor Password: password [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: aluno (3 of 6, 11 complete) Password: password (1 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: aluno Password: password [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: teste (1 of 6, 12 complete) Password: 135790 (3 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: teste Password: 135790 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: teste (1 of 6, 13 complete) Password: 246810 (4 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: teste Password: 246810 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: teste (1 of 6, 14 complete) Password: msfadmin (5 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: teste Password: msfadmin [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: teste (1 of 6, 15 complete) Password: 123456 (6 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: teste Password: 123456 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: aluno (3 of 6, 16 complete) Password: 123456 (2 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: aluno Password: 123456 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: aluno (3 of 6, 17 complete) Password: 246810 (3 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: aluno Password: 246810 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: aluno (3 of 6, 18 complete) Password: msfadmin (4 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: aluno Password: msfadmin [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: professor (2 of 6, 19 complete) Password: 123456 (4 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: professor Password: 123456 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: admin (4 of 6, 20 complete) Password: 123456 (1 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: admin Password: 123456 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: admin (4 of 6, 21 complete) Password: password (2 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: admin Password: password [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: professor (2 of 6, 22 complete) Password: 246810 (5 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: professor Password: 246810 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: professor (2 of 6, 23 complete) Password: 135790 (6 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: professor Password: 135790 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: admin (4 of 6, 24 complete) Password: 135790 (3 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: admin Password: 135790 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: msfadmin (5 of 6, 25 complete) Password: 123456 (1 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: msfadmin Password: 123456 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: aluno (3 of 6, 26 complete) Password: senha123 (5 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: aluno Password: senha123 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: admin (4 of 6, 27 complete) Password: msfadmin (4 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: admin Password: msfadmin [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: admin (4 of 6, 28 complete) Password: senha123 (5 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: admin Password: senha123 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: msfadmin (5 of 6, 29 complete) Password: msfadmin (2 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: msfadmin Password: msfadmin [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: msfadmin (5 of 6, 30 complete) Password: password (3 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: msfadmin Password: password [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: msfadmin (5 of 6, 31 complete) Password: 135790 (4 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: msfadmin Password: 135790 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: msfadmin (5 of 6, 32 complete) Password: senha123 (5 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: msfadmin Password: senha123 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: msfadmin (5 of 6, 33 complete) Password: 246810 (6 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: msfadmin Password: 246810 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: admin (4 of 6, 34 complete) Password: 246810 (6 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: admin Password: 246810 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: user (6 of 6, 35 complete) Password: senha123 (1 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: user Password: senha123 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: aluno (3 of 6, 36 complete) Password: 135790 (6 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: aluno Password: 135790 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: user (6 of 6, 37 complete) Password: password (2 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: user Password: password [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: user (6 of 6, 38 complete) Password: 135790 (3 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: user Password: 135790 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: user (6 of 6, 39 complete) Password: msfadmin (4 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: user Password: msfadmin [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: user (6 of 6, 40 complete) Password: 123456 (5 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: user Password: 123456 [SUCCESS]
+2026-12-18 20:31:49 ACCOUNT CHECK: [http] Host: 192.168.1.3 (1 of 1, 0 complete) User: user (6 of 6, 41 complete) Password: 246810 (6 of 6 complete)
+2026-12-18 20:31:49 ACCOUNT FOUND: [http] Host: 192.168.1.3 User: user Password: 246810 [SUCCESS]
